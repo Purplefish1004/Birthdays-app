@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthdays App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Birthday Gift & Celebration Advisor</h1>
+
+  <form id="birthday-form">
+    <label for="mbti">Friend's MBTI Type</label>
+    <input type="text" id="mbti" placeholder="e.g. INFP" required>
+
+    <label for="tmi">Fun Facts / TMI About Them</label>
+    <textarea id="tmi" placeholder="e.g. collects vinyl records, loves hiking, allergic to chocolate" required></textarea>
+
+    <label for="birthday">Birthday</label>
+    <input type="date" id="birthday" required>
+
+    <label for="budget">Budget ($)</label>
+    <input type="number" id="budget" min="0" placeholder="e.g. 50" required>
+
+    <button type="submit">Get Suggestions</button>
+  </form>
+
+  <div id="results"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
