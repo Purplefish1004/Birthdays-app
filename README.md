@@ -7,19 +7,8 @@ One page. No accounts, no database, no setup — open it and use it.
 
 Next.js 16 · Tailwind · Gemini (optional)
 
----
-
-## ⚠️ Revoke the old API key first
-
-The original version hardcoded a Gemini key in client-side JavaScript and it is
-still in this repository's git history (commit `fa4d742`) on a public GitHub
-remote. **Assume it is compromised.**
-
-1. Revoke it at <https://aistudio.google.com/apikey>
-2. Create a new one
-3. Put it in `.env.local` as `GEMINI_API_KEY`
-
-Deleting the file does not remove it from history. Revoking is the only fix.
+> Built for my Cornell Generative AI club application, then rebuilt as a
+> full Next.js PWA with AI gift ideas, shareable cards, and three themes.
 
 ---
 
