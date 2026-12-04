@@ -1,4 +1,4 @@
-const API_KEY = "AQ.Ab8RN6I8REzTKfRsUwytq7y_lk6BW0x2vJL8U6DNuhrKfWBNrg";
+const API_KEY = "AQ.Ab8RN6LJCJHj3pN9132fJ34P3-9RomPW56i0WrEsA08iow23dw";
 
 // ---------- Storage helpers ----------
 function getFriends() {
